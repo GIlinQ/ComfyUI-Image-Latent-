@@ -1,0 +1,3 @@
+# ComfyUI environment usually provides torch, numpy, and Pillow.
+# Only list additional dependencies here if needed.
+# For this node, no extra dependencies are required.
